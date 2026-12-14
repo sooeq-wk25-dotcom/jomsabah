@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JOM SABAH - Festival</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&display=swap" rel="stylesheet">
+  <style>
+      
+       /* Lora: top banner words and paragraph */
+   nav a, .navbar a, header a {
+    font-family: 'Lora', serif !important;
+    font-weight: 700 !important;
+    -webkit-text-stroke: 0;
+  }
+      
+    /* Nunito: Festival and Introduction */
+   h1, h2 {
+    font-family: 'Nunito', sans-serif !important;
+    font-weight: 900 !important;
+    -webkit-text-stroke: 0;
+    }
+      
+ 
+    body { background: #f5f6f2; }
+
+      
+    .page-title {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 4.4vw;
+      color: #000;
+      padding: 1.5vw 3.8vw;
+      margin-bottom: 3vw;
+    }
+
+
+    /* Yellow box (in front) */
+    .intro-box {
+      position: relative;
+      z-index: 2;
+      width: 58.7%;
+      background: #eeaf24;
+      border-radius: 3.2vw;
+      padding: 7vw 3.8vw 4vw;
+    }
+
+    .intro-box h2 {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 2.7vw;
+      color: #000;
+      margin: 0 0 2.5vw 0;
+      margin-bottom: -28px;
+      margin-top: 80px;
+    }
+
+    .intro-box p {
+      font-family: 'Lora', serif;
+      font-weight: 600;
+      font-size: 1.38vw;
+      line-height: 1.5;
+      color: #000;
+      padding-top: 30px;
+      padding-bottom: 89px;
+    }
+
+    /* Picture (behind) */
+.festival-section {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 3.2vw;
+}
+    
+.festival-img {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 47%;
+    width: 58%;
+    height: 100%;
+    object-position: center center;
+    border-radius: 3.2vw;
+}
+
+
+
+    /* Phone screen */
+    @media (max-width: 768px) {
+      .festival-section { flex-direction: column; }
+      .intro-box { width: 100%; padding: 30px 20px; }
+      .intro-box h2 { font-size: 28px; }
+      .intro-box p { font-size: 16px; }
+      .page-title { font-size: 40px; }
+      .festival-img { position: static; width: 100%; height: auto; border-radius: 20px; }
+    }
+    
+        /* Section headings */
+    .section-title {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 2.2vw;
+      color: #000;
+      padding: 0 3.8vw;
+    }
+
+    /* Culture Festival carousel */
+    .culture-carousel { width: 80%; margin: 2vw auto 0; }
+
+    .slide-card {
+      position: relative;
+      height: 24vw;
+      min-height: 220px;
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .slide-text {
+      position: absolute;
+      z-index: 2;
+      top: 0; left: 0;
+      width: 42%; height: 100%;
+      background: none;
+      padding: 2vw;
+      font-family: 'Lora', serif;
+      color: #fff;
+      font-size: 0.9vw;
+      line-height: 1.4;
+    }
+
+    .slide-pill {
+      display: inline-block;
+      background: #e0452f;
+      color: #fff;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 1.2vw;
+      padding: 0.4vw 1.6vw;
+      border-radius: 50px;
+      margin-bottom: 1vw;
+    }
+
+    .culture-carousel .carousel-indicators {
+      position: static;
+      margin: 1.5vw 0 0;
+    }
+    .culture-carousel .carousel-indicators button {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background-color: #bbb;
+      border: 0;
+    }
+    .culture-carousel .carousel-indicators .active { background-color: #000; }
+
+    /* Customs & Traditions circles */
+    .customs-bar {
+      width: 90%;
+      margin: 2vw auto 0;
+      background: #e0452f;
+      border-radius: 3vw;
+      display: flex;
+      justify-content: space-around;
+      padding: 1.5vw 2vw;
+    }
+
+    .customs-item { text-align: center; width: 25%; }
+
+    .customs-item img {
+      width: 9vw; height: 9vw;
+      min-width: 80px; min-height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+    }
+
+    .customs-item p {
+      font-family: 'Lora', serif;
+      font-weight: 700;
+      font-size: 0.9vw;
+      margin: 0.5vw 0 0;
+
+    }
+
+    /* Sumazau dance card */
+    .dance-card { 
+      width: 70%;
+      margin: 0 auto 4vw;
+      display: flex;
+    }
+
+    .dance-card img {
+      width: 40%;
+      height: 100%;
+      object-position: stretch;
+      object-fit: cover;
+      object-position: left center;
+      object-view-box: inset(5% 58% 0 0);   /* crops off the grey on the right */
+    }
+
+    /* stops the More! button covering the paragraph */
+    .dance-text { padding-bottom: 6vw; }
+    
+    .dance-text {
+      width: 60%;
+      background: #eeaf24;
+      color: #000000;
+      padding: 2.5vw;
+      font-family: 'Lora', serif;
+      font-size: 1.1vw;
+      position: relative;
+    }
+
+    .dance-text h3 {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 1.6vw;
+    }
+
+    .more-btn {
+      position: absolute;
+      right: 2.5vw; bottom: 2vw;
+      background: #ffffff;
+      color: #000000;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      padding: 0.6vw 1.6vw;
+      border-radius: 50px;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .section-title { font-size: 28px; }
+      .culture-carousel, .dance-card { width: 92%; }
+      .slide-text { position: static; width: 100%; font-size: 14px; padding: 20px; }
+      .slide-card { height: auto; }
+      .slide-pill { font-size: 16px; }
+      .customs-bar { flex-wrap: wrap; }
+      .customs-item p { font-size: 13px; }
+      .dance-card { flex-direction: column; }
+      .dance-card img, .dance-text { width: 100%; }
+      .dance-text { font-size: 15px; padding: 25px; }
+      .dance-text h3 { font-size: 22px; }
+      .more-btn { position: static; display: inline-block; margin-top: 15px; }
+    }
+    
+        .culture-carousel .carousel-indicators a {
+      color: #000;
+      font-size: 1.8vw;
+      font-weight: 700;
+      text-decoration: none;
+      margin: 0 12px;
+      line-height: 1;
+    }
+    
+        .slide-card > img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+    
+        .slider-controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-top: 1.5vw;
+    }
+
+    .slider-controls .arrow-btn {
+      background: none;
+      border: 0;
+      color: #000;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 8px;
+    }
+
+    .slider-controls .carousel-indicators {
+      position: static;
+      display: flex;
+      margin: 0;
+    }
+
+    .slider-controls .carousel-indicators button {
+      width: 12px;
+      height: 12px;
+      border: 0;
+      border-radius: 50%;
+      background-color: #bbb;
+      margin: 0 5px;
+      opacity: 1;
+    }
+
+    .nav-item .nav-link:hover {
+      opacity: 0.5;
+    }
+    
+     /* ===== FOOTER ===== */
+.site-footer {
+  background: #efb126;
+  padding: 55px 20px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 85px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  margin-right: 25px;
+}
+
+.footer-logo img {
+  width: 185px;
+  height: auto;
+  display: block;
+}
+
+.footer-col h4 {
+  font-family: 'Nunito', sans-serif !important;
+  font-weight: 900 !important;
+  font-size: 24px;
+  color: #000000;
+  margin: 0 0 16px;
+}
+
+.footer-col a {
+  display: block;
+  margin-bottom: 12px;
+  font-family: 'Lora', serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #000000;
+  text-decoration: none !important;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-col a:last-child {
+  margin-bottom: 0;
+}
+
+.footer-col a:hover {
+  color: #d94f35;
+  padding-left: 6px;
+  text-decoration: none !important;
+}
+
+/* Tablet & Phone */
+@media (max-width: 800px) {
+  .site-footer {
+    padding: 35px 20px;
+  }
+  .footer-inner {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+  }
+  .footer-logo {
+    flex: 0 0 100%;
+    margin-right: 0;
+  }
+  .footer-logo img {
+    width: 140px;
+  }
+  .footer-col {
+    flex: 1 1 120px;
+  }
+  .footer-col h4 {
+    font-size: 20px;
+  }
+  .footer-col a {
+    font-size: 14px;
+  }
+}
+
+    @media (max-width: 768px) {
+      .site-footer { flex-direction: column; padding: 30px 20px; gap: 25px; }
+      .footer-logo img { width: 140px; }
+      .footer-col h3 { font-size: 22px; }
+      .footer-col a { font-size: 16px; margin-bottom: 10px; }
+    }
+    
+          /* Sumazau card text: centred like the design */
+    .dance-text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 4vw 3vw;
+      font-size: clamp(16px, 1.9vw, 38px);
+      line-height: 1.5;
+    }
+
+    .dance-text h3 {
+      font-size: clamp(22px, 2.7vw, 52px);
+      margin-bottom: 1.2vw;
+    }
+
+    .dance-text p { margin: 0; }
+
+    .more-btn {
+      font-size: clamp(14px, 1.9vw, 34px);
+      padding: 0.7vw 2vw;
+    } 
+    
+    
+       @media (min-width: 769px) {
+      .culture-carousel .carousel-inner { height: auto; min-height: 0; }
+
+      .slide-card {
+        height: auto;
+        min-height: 0;
+        container-type: inline-size;
+      }
+
+      .slide-card > img {
+        position: static;
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .slide-text {
+        width: 44%;
+        height: 100%;
+        padding: 5.5cqw 1.8cqw 0 1.8cqw;
+        font-size: 2.35cqw;
+        line-height: 1.45;
+        font-weight: 400;
+      }
+
+      .slide-text p { margin: 0; }
+
+      .slide-pill {
+        font-size: 2.85cqw;
+        line-height: 1.2;
+        padding: 1.5cqw 5.2cqw;
+        margin-bottom: 3.2cqw;
+      }
+    } 
+    
+        /* Slider arrows and dots, like the design */
+    .slider-controls {
+      gap: 18px;
+    }
+
+    /* thin arrows */
+    .slider-controls .arrow-btn {
+      font-size: 0;
+      width: 12px;
+      height: 12px;
+      padding: 0;
+      margin: 0 8px;
+      background: none;
+      border: 0;
+      border-left: 2px solid #000;
+      border-bottom: 2px solid #000;
+      transform: rotate(45deg);       /* < */
+      cursor: pointer;
+    }
+
+    .slider-controls .arrow-btn[data-bs-slide="next"] {
+      transform: rotate(-135deg);     /* > */
+    }
+
+    /* dots */
+    .slider-controls .carousel-indicators button {
+      box-sizing: border-box;
+      flex: none;
+      width: 14px;
+      height: 14px;
+      padding: 0;
+      margin: 0 6px;
+      border: 0;
+      border-radius: 50%;
+      background-color: #cfcfcf !important;
+      opacity: 1;
+    }
+
+       /* black dot = the slide that's showing */
+    .dots .dot {
+      background-color: #cfcfcf;
+    }
+
+    .dots .dot.active,
+    .slider-controls .carousel-indicators button.active,
+    .slider-controls .carousel-indicators button[aria-current="true"] {
+      background-color: #000000 !important;
+    }
+    
+       /* Footer links: fade + underline on hover */
+    .footer-col a:hover {
+      color: #111111;
+      opacity: 0.5;
+      text-decoration: underline;
+      text-underline-offset: 1px;
+    }
+
+    /* Top menu: fade + underline on hover */
+    .navbar .nav-links .nav-link:hover,
+    .navbar .nav-links .nav-link:focus {
+      color: #000000 !important;
+      opacity: 0.5 !important;
+      text-decoration: underline !important;
+      text-underline-offset: 6px;
+    }
+    
+ .footer-col a {
+    color: #000;
+    text-decoration: none !important;
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    transition: color .2s, padding-left .2s;
+}
+
+.footer-col a:hover {
+    color: #d94f35;
+    padding-left: 6px;
+    text-decoration: none !important;
+}
+
+/* laptops */
+@media (max-width: 1200px) {
+    .footer-inner { gap: 50px; }
+    .footer-logo img { width: 170px; }
+}
+
+/* tablets / phones: logo on top, columns below */
+@media (max-width: 800px) {
+    .site-footer { padding: 35px 20px; }
+    .footer-inner {
+        flex-wrap: wrap; gap: 30px;
+        justify-content: flex-start;
+    }
+    .footer-logo { flex: 0 0 100%; }
+    .footer-logo img { width: 140px; }
+    .footer-col { flex: 1 1 120px; }
+    .footer-col h4 { font-size: 20px; }
+    .footer-col a  { font-size: 14px; }
+}
+    
+        /* clickable circles */
+    .customs-item { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+    .customs-item img { transition: transform 0.25s ease, border-color 0.25s ease; }
+    .customs-item:hover img { transform: scale(1.05); }
+    .customs-item.active img { border-color: #efb72c; }
+
+    /* only the chosen card shows, and it drops down */
+    .dance-card { display: none; }
+    .dance-card.active { display: flex; animation: dropDown 0.45s ease; }
+
+    @keyframes dropDown {
+      from { opacity: 0; transform: translateY(-25px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* the crop is only for the Sumazau picture */
+    .dance-card:not(#card-sumazau) img { object-view-box: none; }
+    
+    
+        /* space between the red bar and the footer */
+    .customs-bar {
+      margin-bottom: 6vw;
+    }
+
+    /* when a card is open, the card already has its own space below */
+    .customs-bar:has(~ .dance-card.active) {
+      margin-bottom: 0;
+    }
+    
+   .more-btn {
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.more-btn:hover {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+  color: #000000 !important;
+  transform: scale(1.06);
+}
+    
+        /* circles with the words underneath */
+    .customs-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .customs-item img {
+      display: block;
+    }
+
+    .customs-item .label {
+      display: block;
+      width: 100%;
+      text-align: center;
+      font-family: 'Lora', serif;
+      font-weight: 700;
+      font-size: clamp(14px, 1.1vw, 20px);
+      line-height: 1.3;
+      margin-top: 0.8vw;
+      color: #ffffff;
+    }
+    
+    
+        /* =====================================================
+       RESPONSIVE: tablet and phone
+       ===================================================== */
+
+    /* ---------- Tablet (769px - 1024px) ---------- */
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .page-title { font-size: 5vw; }
+      .intro-box { padding: 6vw 3.5vw 4vw; }
+      .intro-box h2 { font-size: 3.4vw; }
+      .intro-box p { font-size: 1.9vw; }
+
+      .section-title { font-size: 3.4vw; }
+
+      .culture-carousel { width: 88%; }
+
+      .customs-bar { width: 94%; }
+      .customs-item img { width: 12vw; height: 12vw; }
+      .customs-item .label { font-size: 15px; }
+
+      .dance-card { width: 90%; }
+      .dance-text { font-size: clamp(16px, 2.2vw, 24px); padding: 4vw 3.5vw; }
+      .dance-text h3 { font-size: clamp(22px, 3vw, 34px); }
+      .more-btn { font-size: clamp(14px, 2vw, 22px); padding: 1vw 2.6vw; }
+    }
+
+    /* ---------- Small laptop / tablet landscape (992px - 1200px): menu fits in one row ---------- */
+    @media (min-width: 992px) and (max-width: 1200px) {
+      .top-nav .navbar-brand img { width: 110px; height: auto; }
+      .navbar-nav { column-gap: 1.2vw !important; }
+      .navbar-nav .nav-link { font-size: 15px; }
+    }
+
+    /* ---------- Tablet and phone: top menu ---------- */
+    @media (max-width: 991px) {
+      .top-nav .navbar-brand img { width: 90px; height: auto; }
+      .navbar-nav .nav-link { padding: 10px 0; }
+    }
+
+    /* ---------- Phone (768px and below) ---------- */
+    @media (max-width: 768px) {
+      .page-title { font-size: 36px; padding: 20px 20px 0; margin-bottom: 20px; }
+
+      .festival-section { min-height: 0; }
+      .intro-box { border-radius: 22px; padding: 28px 22px; }
+      .intro-box h2 { font-size: 26px; margin-bottom: 14px; }
+      .intro-box p { font-size: 16px; }
+      .festival-img { margin-top: 14px; }
+
+      .section-title { font-size: 26px; padding: 0 20px; }
+
+      /* slider: photo on top, words underneath */
+      .slide-card { height: auto; min-height: 0; background-color: #5a5550; border-radius: 14px; }
+      .slide-card > img {
+        position: static;
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        object-position: right center;
+      }
+      .slide-text {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 18px 18px 22px;
+        background: #5a5550;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+      .slide-text p { margin: 0; }
+      .slide-pill { font-size: 17px; padding: 6px 20px; margin-bottom: 12px; }
+      .slider-controls { margin-top: 16px; }
+
+      /* red bar: the 3 circles stay in one row */
+      .customs-bar {
+        width: 92%;
+        flex-wrap: nowrap;
+        padding: 18px 8px;
+        border-radius: 24px;
+        margin-bottom: 30px;
+      }
+      .customs-item { width: 32%; }
+      .customs-item img {
+        width: 20vw; height: 20vw;
+        min-width: 64px; min-height: 64px;
+        border-width: 2px;
+      }
+      .customs-item .label { font-size: 12px; margin-top: 8px; }
+
+      /* cards: photo on top, words underneath */
+      .dance-card { width: 92%; margin-bottom: 40px; }
+      .dance-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        object-position: center top;
+      }
+      .dance-text { width: 100%; padding: 24px 22px 28px; font-size: 16px; line-height: 1.55; }
+      .dance-text h3 { font-size: 22px; margin-bottom: 10px; }
+      .more-btn {
+        position: static;
+        align-self: flex-end;
+        margin-top: 18px;
+        font-size: 16px;
+        padding: 9px 22px;
+      }
+    }
+
+    /* ---------- Small phone (480px and below) ---------- */
+    @media (max-width: 480px) {
+      .page-title { font-size: 32px; }
+      .intro-box p { font-size: 15px; }
+      .slide-text { font-size: 14px; }
+      .customs-item .label { font-size: 11px; }
+    }
+    
+   
+/* Mobile: Image on top, Introduction below */
+@media screen and (max-width: 768px) {
+
+  .festival-section {
+    display: flex;
+    flex-direction: column-reverse;
+    width: 100%;
+    min-height: 0;
+  }
+
+  .festival-img {
+    position: static;
+    display: block;
+    width: 118%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+    margin: 0;
+  }
+
+  .intro-box {
+    position: relative;
+    width: 100%;
+    padding-bottom: 20px;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .intro-box h2 {
+    font-size: 26px;
+    margin-bottom: 14px;
+  }
+
+  .intro-box p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+}
+    
+    .top-nav .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23000000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+ 
+       html { scroll-behavior: smooth; } 
+    
+    
+        @media (max-width: 768px) {
+      .slide-card { background-color: #eeaf24; }
+
+      /* show only the photo, without the blurred strip on the left */
+      .slide-card > img {
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        object-position: right center;
+      }
+
+      /* grey panel becomes yellow, with black words so they are easy to read */
+      .slide-text {
+        background: #eeaf24;
+        color: #000000;
+      }
+    }
+    
+        /* all three yellow panels the same height on phones and tablets */
+    @media (max-width: 768px) {
+      .slide-text { min-height: 190px; }      /* 500px - 768px wide */
+    }
+    @media (max-width: 499px) {
+      .slide-text { min-height: 240px; }      /* normal phones */
+    }
+    @media (max-width: 380px) {
+      .slide-text { min-height: 280px; }      /* small phones */
+    }
+    
+        @media (max-width: 768px) {
+      .customs-bar {
+        position: relative;
+        z-index: 2;                 /* red bar on top */
+      }
+
+      .dance-card {
+        margin-top: -60px;          /* more of the picture hides under the red bar */
+      }
+
+      .dance-card img {
+        aspect-ratio: 3 / 4;        /* taller, bigger picture */
+        object-fit: cover;
+        object-position: center top;
+      }
+    }
+    
+        @media (max-width: 768px) {
+      .slide-card > img {
+        object-position: 87% center;
+      }
+    }
+    .menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: #111;
+  border-radius: 2px;
+}
+
+@media (max-width: 991px) {
+  .menu-toggle {
+    display: flex;
+  }
+}
+    
+/* Uniform Header / Navigation Bar */
+header.navbar {
+    background-color: #eeb72b;
+    height: 85px;
+    padding: 0 60px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+header.navbar .logo {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+header.navbar .nav-links {
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+header.navbar .nav-links a {
+    font-family: 'Lora', Georgia, serif !important;
+    text-decoration: none;
+    color: #111111;
+    font-size: 16px;
+    font-weight: 700 !important;
+    transition: opacity 0.2s ease;
+}
+
+header.navbar .nav-links a:hover {
+    opacity: 0.5;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: #111;
+    border-radius: 2px;
+}
+
+@media (max-width: 992px) {
+    header.navbar {
+        position: relative;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    
+
+    header.navbar .logo {
+        height: 48px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    header.navbar .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #eeb72b;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 24px;
+        box-sizing: border-box;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        z-index: 999;
+    }
+
+    header.navbar .nav-links.active {
+        display: flex;
+    }
+}
+
+header.navbar .logo-container,
+header.navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+  </style>
+</head>
+<body>
+ 
+     <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <a class="navbar-brand" href="about.html">
+                <img src="soo-img/logo.png" alt="Jom Sabah Logo" class="logo">
+            </a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="homepage.html">Home</a>
+            <a href="history.html">History</a>
+            <a href="Places.html">Places</a>
+            <a href="Culture.html">Culture</a>
+            <a href="Festival.html">Festivals</a>
+            <a href="food.html">Food</a>
+            <a href="game.html">Game</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+    
+  <h1 class="page-title">Festival</h1>
+
+  <section class="festival-section">
+    <div class="intro-box">
+      <h2>Introduction</h2>
+      <p>
+        Sabah is known for its colourful festivals and celebrations. These festivals
+        reflect the traditions, beliefs and lifestyles of its different ethnic
+        communities. They also bring people together to celebrate cultural diversity
+        and preserve traditional heritage.
+      </p>
+    </div>
+
+    <!-- Change to your own picture file name -->
+    <img src="soo-img/introfespic.jpg" alt="Traditional dancer in Sabah" class="festival-img">
+  </section>
+
+    <!-- Culture Festival -->
+  
+  <h2 class="section-title text-center mt-5" id="culture">Culture Festival</h2>
+
+  <div id="cultureSlider" class="carousel slide culture-carousel" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <div class="slide-card">
+          <img src="soo-img/pesta.png" alt="Pesta Keamaatan">
+          <div class="slide-text">
+            <span class="slide-pill">Pesta Kaamatan</span>
+            <p>Pesta Kaamatan is a traditional harvest festival celebrated to give thanks for a good rice harvest. It features traditional dances, music, cultural performances and the Unduk Ngadau beauty pageant.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-card" style="background-image: url('slide2.jpg');">
+           <img src="soo-img/regatta.png" alt="Regatta Lepa">
+          <div class="slide-text">
+            <span class="slide-pill">Regatta Lepa</span>
+            <p>Regatta Lepa is a traditional water festival celebrating the Bajau community's seafaring heritage. Colourful traditional boats called lepa are decorated with beautiful designs and take part in boat competitions and water performances.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-card" style="background-image: url('slide3.jpg');">
+          <img src="soo-img/festival-img/pestak.png" alt="Pesta Kalimaran">
+          <div class="slide-text">
+            <span class="slide-pill">Pesta Kalimaran</span>
+            <p>Pesta Kalimaran celebrates the traditional culture and heritage of the Murut community. Visitors can enjoy traditional dances, music, handicrafts, costumes and cultural activities. It helps preserve Murut traditions for future generations.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+      <div class="slider-controls">
+      <button type="button" class="arrow-btn" data-bs-target="#cultureSlider" data-bs-slide="prev" aria-label="Previous">&lt;</button>
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#cultureSlider" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#cultureSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#cultureSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <button type="button" class="arrow-btn" data-bs-target="#cultureSlider" data-bs-slide="next" aria-label="Next">&gt;</button>
+    </div>
+
+    <!-- Customs & Traditions -->
+  
+  <h2 class="section-title mt-5" id="customs">Customs &amp; Traditions</h2>
+
+   <div class="customs-bar">
+    <button type="button" class="customs-item active" data-target="card-sumazau">
+      <img src="soo-img/circle3%20(2).png" alt="Sumazau Dance">
+      <span class="label">Sumazau Dance</span>
+    </button>
+    <button type="button" class="customs-item" data-target="card-unduk">
+      <img src="soo-img/circle3%20(3).png" alt="Unduk Ngadau">
+      <span class="label">Unduk Ngadau</span>
+    </button>
+    <button type="button" class="customs-item" data-target="card-gong">
+      <img src="soo-img/circle3%20(1).png" alt="Traditional Music and Gong Performance">
+      <span class="label">Traditional Music and Gong Performance</span>
+    </button>
+  </div>
+  
+  <!-- Sumazau card -->
+    <div class="dance-card row g-0 active" id="card-sumazau">
+    <img class="col-12 col-md-5" src="soo-img/custom2.png" alt="Sumazau Dance">
+    <div class="dance-text col-12 col-md-7">
+      <h3>Sumazau Dance</h3>
+      <p>Sumazau is a traditional dance of the Kadazan-Dusun community. Dancers move their arms like birds spreading their wings while following the rhythm of traditional gongs. It is commonly performed during the Kaamatan Festival.</p>
+      <a href="Sumazau.html" class="more-btn">More! &rarr;</a>
+    </div>
+  </div>
+
+    <!-- Unduk Ngadau card -->
+  <div class="dance-card" id="card-unduk">
+    <img src="soo-img/sub2.png" alt="Unduk Ngadau">
+    <div class="dance-text">
+      <h3>Unduk Ngadau</h3>
+      <p>Unduk Ngadau is a beauty pageant held during the Kaamatan Festival. It honours Huminodun, a legendary maiden of the Kadazan-Dusun people, and celebrates grace, culture and tradition.</p>
+      <a href="Unduk%20Ngadau.html" class="more-btn">More! &rarr;</a>
+    </div>
+  </div>
+  
+  <!-- Gong card -->
+  <div class="dance-card" id="card-gong">
+    <img src="soo-img/sub3.png" alt="Traditional Music and Gong Performance">
+    <div class="dance-text">
+      <h3>Traditional Music and Gong Performance</h3>
+      <p>Gongs are an important part of Sabah's traditional music. Groups of players create rhythms that accompany dances and ceremonies, especially during festivals.</p>
+      <a href="Traditional%20Music%20and%20Gong%20Performance.html" class="more-btn">More! &rarr;</a>
+    </div>
+  </div>
+  
+  
+    <!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <a href="about.html" class="footer-logo">
+      <img src="soo-img/logoclear.png" alt="Jom Sabah logo">
+    </a>
+
+    <div class="footer-col">
+      <h4>Info</h4>
+      <a href="homepage.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="Culture.html">Culture</a>
+      <a href="food.html">Food</a>
+      <a href="game.html">Game</a>
+      <a href="about.html">About Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Place</h4>
+      <a href="Subpage1.html">Nature &amp; Wildlife</a>
+      <a href="Subpage2.html">Islands &amp; Beaches</a>
+      <a href="Subpage3.html">Cultural Attractions</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Festival</h4>
+      <a href="Festival.html#culture">Culture Festival</a>
+      <a href="Festival.html#customs">Customs &amp; Traditions</a>
+    </div>
+
+  </div>
+</footer>
+  
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+   <script>
+    (function () {
+      var dots = Array.prototype.slice.call(
+        document.querySelectorAll('#dots .dot, .slider-controls .carousel-indicators button')
+      );
+      if (!dots.length) return;
+
+      function paint(c) {
+        dots.forEach(function (d, i) {
+          d.style.setProperty('background-color', i === c ? '#000000' : '#cfcfcf', 'important');
+        });
+      }
+
+      // 新版：滚动式轮播 (#slidesTrack)
+      var track = document.getElementById('slidesTrack');
+      if (track) {
+        track.addEventListener('scroll', function () {
+          paint(Math.round(track.scrollLeft / track.clientWidth));
+        });
+        paint(0);
+      }
+
+      // 旧版：Bootstrap 轮播 (#cultureSlider)
+      var slider = document.getElementById('cultureSlider');
+      if (slider) {
+        var items = slider.querySelectorAll('.carousel-item');
+        slider.addEventListener('slide.bs.carousel', function (e) { paint(e.to); });
+        var mo = new MutationObserver(function () {
+          var c = 0;
+          items.forEach(function (it, i) { if (it.classList.contains('active')) c = i; });
+          paint(c);
+        });
+        items.forEach(function (it) { mo.observe(it, { attributes: true, attributeFilter: ['class'] }); });
+        paint(0);
+      }
+    })();
+  </script>
+  
+      <script>
+    (function () {
+      var items = document.querySelectorAll('.customs-item');
+      var cards = document.querySelectorAll('.dance-card');
+
+      function show(id) {
+        items.forEach(function (i) { i.classList.toggle('active', i.getAttribute('data-target') === id); });
+        cards.forEach(function (c) { c.classList.toggle('active', c.id === id); });
+      }
+
+      function save(id) {
+        try { sessionStorage.setItem('openCard', id); } catch (e) {}
+      }
+
+      // restore what was open before leaving the page
+      try {
+        var saved = sessionStorage.getItem('openCard');
+        if (saved !== null) show(saved);
+      } catch (e) {}
+
+      items.forEach(function (item) {
+        item.addEventListener('click', function () {
+          var id = item.getAttribute('data-target');
+          var isOpen = item.classList.contains('active');
+          show(isOpen ? '' : id);
+          save(isOpen ? '' : id);
+        });
+      });
+    })();
+  </script>
+
+  <script>
+        document.getElementById('menuToggle').addEventListener('click', function () {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+  
+  </body>
+</html>

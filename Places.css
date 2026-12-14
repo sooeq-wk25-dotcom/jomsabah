@@ -1,0 +1,427 @@
+/* Header / Navigation Bar */
+header.navbar {
+    background-color: #eeb72b;
+    height: 85px;
+    padding: 0 60px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+header.navbar .logo-container,
+header.navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+header.navbar .logo {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+header.navbar .nav-links {
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+header.navbar .nav-links a {
+    font-family: 'Lora', Georgia, serif;
+    text-decoration: none;
+    color: #111111;
+    font-size: 16px;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+}
+
+header.navbar .nav-links a:hover {
+    opacity: 0.5;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 28px;
+    height: 3px;
+    background: #111;
+    border-radius: 2px;
+}
+
+@media (max-width: 992px) {
+    header.navbar {
+        position: relative;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    header.navbar .logo {
+        height: 48px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    header.navbar .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #eeb72b;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 24px;
+        box-sizing: border-box;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        z-index: 999;
+    }
+
+    header.navbar .nav-links.active {
+        display: flex;
+    }
+}
+
+/* ===== PAGE ===== */
+.places {
+    background: #f8f7f2;
+    padding: 25px clamp(12px, 3vw, 25px) 60px;
+}
+
+.places-heading {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: clamp(24px, 3vw, 38px);
+    margin: 0 0 20px;
+}
+
+/* ===== TOP 3 ===== */
+.green-pill {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 22px;
+    padding: clamp(8px, 1.2vw, 12px) clamp(20px, 5vw, 50px);
+    background: #3f6b3b;
+    color: #fff;
+    border-radius: 40px;
+    font-size: clamp(13px, 2.4vw, 28px);
+    font-weight: 800;
+    text-align: center;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* top 3 pictures: always one row, scales with the screen */
+.top3-row {
+    display: flex;
+    flex-direction: row;
+    gap: clamp(8px, 2vw, 20px);
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto 50px;
+}
+
+.top3-card {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 5 / 6;
+    border-radius: 20px;
+    overflow: hidden;
+    display: block;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.top3-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Dark horizontal bar across middle on hover */
+.top3-overlay {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    padding: clamp(8px, 1.5vw, 14px) 10px;
+    background: rgba(30, 30, 30, 0.55);
+    color: #ffffff;
+    font-family: 'Nunito', sans-serif;
+    font-size: clamp(12px, 2vw, 22px);
+    font-weight: 800;
+    text-align: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+
+    opacity: 0;
+    transform: translateY(-50%) scale(0.92);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.top3-card:hover img {
+    transform: scale(1.06);
+}
+
+.top3-card:hover .top3-overlay {
+    opacity: 1;
+    transform: translateY(-50%) scale(1);
+}
+
+/* ===== CATEGORY HEADING ===== */
+.cat-heading {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: clamp(22px, 3vw, 34px);
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+/* ===== PLACE CARD ===== */
+.place-card {
+    position: relative;
+    max-width: 900px;
+    height: clamp(220px, 40vw, 320px);
+    margin: 0 auto 50px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0,0,0,.25);
+}
+
+.place-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* frosted glass panel behind the words */
+.place-glass {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    padding: clamp(27px, 3vw, 30px);
+    background: rgba(0, 0, 0, 0.35);
+    -webkit-backdrop-filter: blur(1px);
+    backdrop-filter: blur(1px);
+    color: #fff;
+    overflow: hidden;
+}
+
+.place-glass p {
+    font-family: 'Lora', serif;
+    font-size: clamp(11px, 1.3vw, 15px);
+    line-height: 1.6;
+    margin: 12px 0 0;
+}
+
+.place-pill {
+    display: inline-block;
+    background: #F4B936;
+    color: #000;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: clamp(12px, 1.6vw, 18px);
+    padding: 6px 18px;
+    border-radius: 30px;
+}
+
+/* More! button */
+.more-btn {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    padding: 8px 18px;
+    border-radius: 30px;
+    transition: transform .2s;
+}
+
+.more-btn:hover {
+    opacity: 0.5;
+    transform: scale(1.08);
+}
+
+/* ===== VIDEO SECTION ===== */
+.video-section {
+    display: flex;
+    align-items: center;
+    gap: clamp(14px, 3vw, 30px);
+    max-width: 900px;
+    margin: 0 auto 50px;
+    padding: clamp(14px, 3vw, 24px);
+    background: #4a7545;
+    border-radius: 20px;
+    box-shadow: 0 6px 14px rgba(0,0,0,.25);
+}
+
+.video-box {
+    flex: 1.4;
+    min-width: 0;
+}
+
+.video-box video {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    background: #000;
+}
+
+.video-text {
+    flex: 1;
+    color: #fff;
+}
+
+.video-text h3 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: clamp(20px, 3vw, 32px);
+    margin: 0 0 10px;
+}
+
+.video-text p {
+    font-family: 'Lora', serif;
+    font-size: clamp(11px, 1.3vw, 15px);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background: #efb126;
+    padding: 50px 20px;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-logo img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+.footer-col h4 {
+    margin: 0 0 14px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #000;
+    font-family: 'Nunito', sans-serif;
+}
+
+.footer-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-col a {
+    color: #000;
+    text-decoration: none;
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    font-weight: 400;
+    transition: color .2s, padding-left .2s;
+}
+
+.footer-col a:hover {
+    color: #d94f35;
+    padding-left: 6px;
+}
+
+/* =====================================================
+   LAPTOP + TABLET (1200px and below)
+   ===================================================== */
+@media (max-width: 1200px) {
+    .footer-inner { gap: 50px; }
+    .footer-logo img { width: 170px; }
+}
+
+/* tablet only: 768px to 1023px */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .logo { width: 110px; }
+    .nav-links { gap: 10px; }
+}
+
+/* =====================================================
+   SMALL TABLET + PHONE (800px and below)
+   ===================================================== */
+@media (max-width: 800px) {
+    .site-footer { padding: 35px 20px; }
+    .footer-inner {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: flex-start;
+    }
+    .footer-logo { flex: 0 0 100%; }
+    .footer-logo img { width: 140px; }
+    .footer-col { flex: 1 1 120px; }
+    .footer-col h4 { font-size: 20px; }
+    .footer-col a  { font-size: 14px; }
+}
+
+/* =====================================================
+   PHONE (767px and below)
+   ===================================================== */
+@media (max-width: 767px) {
+    .place-card {
+        display: flex;
+        height: auto;
+        min-height: 260px;
+        margin-bottom: 36px;
+    }
+    .place-glass {
+        position: relative;
+        width: 62%;
+        padding: 16px;
+        overflow: visible;
+    }
+    .place-glass p { font-size: 12px; line-height: 1.55; }
+    .place-pill { font-size: 13px; padding: 5px 14px; }
+    .more-btn { right: 14px; bottom: 14px; padding: 7px 14px; font-size: 14px; }
+    .top3-row { margin-bottom: 36px; }
+}
+
+/* =====================================================
+   SMALL PHONE (600px and below)
+   ===================================================== */
+@media (max-width: 600px) {
+    .video-section { flex-direction: column; align-items: stretch; margin-bottom: 36px; }
+    .video-box { width: 100%; flex: none; }
+    .video-text p { font-size: 13px; }
+    .place-glass { width: 68%; }
+}

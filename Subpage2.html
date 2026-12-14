@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kota Kinabalu | Jom Sabah</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Subpage2.css">
+</head>
+<body>
+
+<!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <a class="navbar-brand" href="about.html">
+                <img src="soo-img/logo.png" alt="Jom Sabah Logo" class="logo">
+            </a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="homepage.html">Home</a>
+            <a href="history.html">History</a>
+            <a href="Places.html">Places</a>
+            <a href="Culture.html">Culture</a>
+            <a href="Festival.html">Festivals</a>
+            <a href="food.html">Food</a>
+            <a href="game.html">Game</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+<!-- ===== PLACE DETAIL ===== -->
+<main class="detail">
+    <img class="detail-bg" src="soo-img/island2.png" alt="Mount Kinabalu">
+
+    <div class="detail-glass">
+        <h1 class="pill">Sipadan Island</h1>
+
+        <p class="detail-text">
+           Sipadan Island is internationally famous for its beautiful underwater environment and rich marine biodiversity. It is a popular destination for scuba diving, where visitors can explore colourful coral reefs and observe sea turtles and tropical fish.
+        </p>
+
+        <h2 class="pill pill-small">Activities</h2>
+
+        <img class="activity-img" src="soo-img/island2.0.png" alt="Hikers on Mount Kinabalu">
+
+        <ul class="activity-list">
+            <li>Hiking and mountain climbing</li>
+            <li>Enjoying nature photography</li>
+            <li>Exploring nature trails and beautiful landscapes</li>
+        </ul>
+    </div>
+
+    <a href="Places.html" class="return-btn">Return <span>↵</span></a>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+
+        <a href="about.html" class="footer-logo">
+            <img src="soo-img/logoclear.png" alt="Jom Sabah logo">
+        </a>
+
+        <div class="footer-col">
+            <h4>Info</h4>
+            <ul>
+               <li><a href="homepage.html">Home</a></li>
+                        <li><a href="history.html">History</a></li>
+                        <li><a href="Culture.html">Culture</a></li>
+                        <li><a href="food.html">Food</a></li>
+                        <li><a href="game.html">Game</a></li>
+                        <li><a href="about.html">About Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Place</h4>
+            <ul>
+                <li><a href="Subpage1.html">Nature &amp; Wildlife</a></li>
+                <li><a href="Subpage2.html">Islands &amp; Beaches</a></li>
+                <li><a href="Subpage3.html">Cultural Attractions</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Festival</h4>
+            <ul>
+                <li><a href="Festival.html#culture">Culture Festival</a></li>
+                <li><a href="Festival.html#customs">Customs &amp; Traditions</a></li>
+            </ul>
+        </div>
+
+    </div>
+    </footer>
+
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function () {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

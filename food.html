@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Traditional Food of Sabah</title>
+
+        <link rel="stylesheet" href="food.css" />
+    </head>
+
+    <body>
+        <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <a class="navbar-brand" href="about.html">
+                <img src="soo-img/logo.png" alt="Jom Sabah Logo" class="logo">
+            </a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="homepage.html">Home</a>
+            <a href="history.html">History</a>
+            <a href="Places.html">Places</a>
+            <a href="Culture.html">Culture</a>
+            <a href="Festival.html">Festivals</a>
+            <a href="food.html">Food</a>
+            <a href="game.html">Game</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+        <!-- Main Food Section -->
+        <main>
+            <!-- Food Introduction -->
+            <section class="food-intro">
+                <h1>Food</h1>
+
+                <div class="intro-banner">
+                    <div class="intro-image">
+                        <img src="soo-img/Foodexplain.png" alt="Traditional Food of Sabah" />
+                    </div>
+
+                    <div class="intro-text">
+                        <h2>Traditional Food of Sabah</h2>
+                        <p>
+                            Sabah is well known for its rich and diverse traditional cuisine, influenced by its many
+                            indigenous communities, including the Kadazan Dusun, Bajau, Murut and other ethnic groups.
+                            Each community has its own unique cooking styles, recipes and food traditions passed down
+                            through generations. Sabah's traditional dishes are often prepared using fresh seafood,
+                            locally grown rice, tropical fruits, wild vegetables and natural herbs.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Traditional Food List -->
+
+            <section class="traditional-food">
+                <h2>5 Traditional Foods You Should Know</h2>
+
+                <div class="food-gallery">
+                    <img src="soo-img/Hinava.png" alt="Hinava" />
+                    <img src="soo-img/Pinasakan.png" alt="Pinasakan" />
+                    <img src="soo-img/Ambuyat.png" alt="Ambuyat" />
+                    <img src="soo-img/Bosou.png" alt="Bosou" />
+                    <img src="soo-img/Kelupis.png" alt="Kelupis" />
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <a href="#" class="footer-logo">
+                    <img src="soo-img/logoclear.png" alt="Jom Sabah logo" />
+                </a>
+
+                <div class="footer-col">
+                    <h4>Info</h4>
+                    <a href="homepage.html">Home</a>
+                    <a href="history.html">History</a>
+                    <a href="Culture.html">Culture</a>
+                    <a href="food.html">Food</a>
+                    <a href="game.html">Game</a>
+                    <a href="about.html">About Us</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Place</h4>
+                    <a href="Subpage1.html">Nature &amp; Wildlife</a>
+                    <a href="Subpage2.html">Islands &amp; Beaches</a>
+                    <a href="Subpage3.html">Cultural Attractions</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Festival</h4>
+                    <a href="Festival.html#culture">Culture Festival</a>
+                    <a href="Festival.html#customs">Customs &amp; Traditions</a>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+        document.getElementById('menuToggle').addEventListener('click', function () {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+
+    </body>
+</html>

@@ -1,0 +1,712 @@
+
+/* Header / Navigation Bar */
+header.navbar {
+    background-color: #eeb72b;
+    height: 85px;
+    padding: 0 60px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+header.navbar .logo-container,
+header.navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+header.navbar .logo {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+header.navbar .nav-links {
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+header.navbar .nav-links a {
+    font-family: 'Lora', Georgia, serif;
+    text-decoration: none;
+    color: #111111;
+    font-size: 16px;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+}
+
+header.navbar .nav-links a:hover {
+    opacity: 0.5;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 28px;
+    height: 3px;
+    background: #111;
+    border-radius: 2px;
+}
+
+@media (max-width: 992px) {
+    header.navbar {
+        position: relative;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    header.navbar .logo {
+        height: 48px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    header.navbar .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #eeb72b;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 24px;
+        box-sizing: border-box;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        z-index: 999;
+    }
+
+    header.navbar .nav-links.active {
+        display: flex;
+    }
+}
+
+
+
+/* Culture Introduction */
+.culture-intro {
+    padding: 25px;
+    background-color: #f8f7f2;
+}
+
+.culture-intro h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.culture-banner {
+    height: 180px;
+    background-image: url("soo-img/Culture.img1.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    padding: 28px;
+}
+
+.culture-banner h3 {
+    color: white;
+    font-size: 103px;
+    font-weight: bold;
+    margin-bottom: -12px;
+}
+
+.culture-description {
+    background-color: #f5b91b;
+    padding: 25px;
+    border-radius: 0 0 15px 15px;
+    margin-top: -5px;
+}
+
+.culture-description p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #333;
+    text-align: justify;
+}
+ 
+    
+
+.culture-banner {
+    height: 479px;
+    background-image: url("soo-img/Culture.img1.png");
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    padding: 30px;
+}
+
+.culture-banner h3 {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+/* ===== TYPE OF ETHNIC GROUP ===== */
+.ethnic-section { padding: 24px 0 60px; }
+
+.ethnic-title {
+    width: fit-content; margin: 0 auto 20px; padding: 12px 45px;
+    background: #d94f35; color: #fff; border-radius: 40px;
+    font-size: 36px; font-weight: 800;
+    font-family: Nunito
+}
+
+.ethnic-carousel {
+    position: relative; height: 532px;
+    max-width: 862px; margin: 0 auto; overflow: hidden;
+}
+
+.ethnic-card {
+    position: absolute; top: 50%; left: 50%;
+    width: 170px; height: 450px;
+    border-radius: 85px; overflow: hidden;
+    box-shadow: 8px 10px 14px rgba(0,0,0,.25);
+    background: #999;
+    transform: translate(-50%, -50%) scale(.85);
+    opacity: 0; pointer-events: none;
+    transition: transform .5s ease, opacity .5s ease;
+}
+.ethnic-card img { width: 110%; height: 134%; object-fit: cover; display: block; }
+
+.ethnic-card.prev   { transform: translate(-190%, -50%) scale(.85); opacity: 1; }
+.ethnic-card.active { transform: translate(-50%, -50%) scale(1.15); opacity: 1; z-index: 2; }
+.ethnic-card.next   { transform: translate(90%, -50%) scale(.85);  opacity: 1; }
+
+/* caption + transparent gradient: only visible on the middle card */
+.ethnic-caption {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 70px 14px 28px; text-align: center; color: #fff;
+    background: linear-gradient(to bottom, transparent, rgba(60,20,10,.9) 45%);
+    opacity: 0; transform: translateY(20px);
+    transition: opacity .4s ease .15s, transform .4s ease .15s;
+}
+.ethnic-card.active .ethnic-caption { opacity: 1; transform: none; }
+
+.ethnic-caption h3 { margin: 0 0 6px; font-size: 22px; }
+.ethnic-caption p  { margin: 0; font-family: 'Lora', serif; font-style: italic; font-size: 12px; line-height: 1.5; }
+
+/* arrows */
+.ethnic-arrow {
+    position: absolute; top: 45%; transform: translateY(-50%);
+    background: none; border: 0; cursor: pointer; z-index: 5;
+    font-size: 107px; line-height: 1; color: #000; padding: -3px;
+}
+.ethnic-arrow.left  { left: 3px; }
+.ethnic-arrow.right { right: 3px; }
+
+/* ===== TRADITIONAL CLOTHING ===== */
+.clothing-section { padding: 40px 0 80px; }
+
+.clothing-slider {
+    position: relative;
+    width: 100%; max-width: 1300px; height: 720px;
+    margin: 0 auto; overflow: hidden;
+    background: #25282d;
+    border-radius: 20px;
+}
+
+/* white circle */
+.clothing-slider::before {
+    content: "";
+    position: absolute; top: -16%; left: 50%;
+    width: 78%; height: 87%;
+    transform: translateX(-50%);
+    background: #f4f4f0;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.clothing-title {
+    position: absolute; top: 30px; left: 50%;
+    transform: translateX(-50%);
+    z-index: 5; white-space: nowrap;
+    padding: 16px 70px;
+    background: #d94f35; color: #fff; border-radius: 30px;
+    font-size: 40px; font-weight: 800;
+    font-family: Nunito
+}
+
+/* slides: hidden unless active */
+.clothing-slide {
+    position: absolute; inset: 0;
+    visibility: hidden; opacity: 0;
+    transition: opacity .3s ease, visibility 0s .3s;   /* old slide fades out fast */
+}
+.clothing-slide.active {
+    visibility: visible; opacity: 1;
+    transition: none;
+}
+
+/* people */
+.clothing-person {
+    position: absolute; bottom: 0;
+    height: 91%; width: auto; max-width: 36%;
+    object-fit: contain; object-position: bottom;
+    z-index: 3;
+}
+.clothing-person.left  { left: 0; }
+.clothing-person.right { right: 0; }
+
+/* text */
+.clothing-text {
+    position: absolute; top: 163px; left: 50%;
+    transform: translateX(-50%);
+    width: 46%; text-align: center; z-index: 2;
+}
+.clothing-text h3 { margin: 0 0 14px; font-size: 52px; font-weight: 800; color: #000; font-family: Nunito}
+.clothing-text p {
+    margin: 0; color: #000;
+    font-family: 'Lora', serif; font-style: italic; font-weight: 600;
+    font-size: 20px; line-height: 1.7;
+}
+
+/* ===== entrance animations (run each time a slide becomes active) ===== */
+.clothing-slide.active .clothing-person.left  { animation: fromLeft  .6s ease .3s both; }
+.clothing-slide.active .clothing-person.right { animation: fromRight .6s ease .3s both; }
+.clothing-slide.active .clothing-text         { animation: riseUp    .5s ease .45s both; }
+
+@keyframes fromLeft  { from { opacity: 0; transform: translateX(-80px); } to { opacity: 1; transform: none; } }
+@keyframes fromRight { from { opacity: 0; transform: translateX(80px);  } to { opacity: 1; transform: none; } }
+@keyframes riseUp    { from { opacity: 0; transform: translate(-50%, 30px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+/* dots */
+.clothing-dots {
+    position: absolute; bottom: 20px; left: 50%;
+    transform: translateX(-50%);
+    display: flex; gap: 14px; z-index: 6;
+}
+.clothing-dots .dot {
+    width: 26px; height: 12px; border-radius: 10px;
+    background: #8a8d92; cursor: pointer;
+    transition: width .3s, background .3s;
+}
+.clothing-dots .dot.active { width: 70px; background: #d9d9d9; }
+
+.clothing-slider {
+    cursor: grab;
+    user-select: none;
+    touch-action: pan-y;   /* phone: vertical scroll still works, horizontal swipe is ours */
+}
+.clothing-slider.dragging { cursor: grabbing; }
+
+
+/* ===== TRADITIONAL MUSIC AND DANCE ===== */
+.md-section { padding: 40px 20px 80px; }
+
+.md-title {
+    width: fit-content; margin: 0 auto 40px; padding: 14px 60px;
+    background: #d94f35; color: #fff; border-radius: 40px;
+    font-size: 36px; font-weight: 800;
+    font-family: Nunito
+}
+
+.md-box {
+    display: flex; align-items: center; gap: 50px;
+    max-width: 1100px; margin: 0 auto; padding: 40px;
+    background: #3f6b3b; border-radius: 30px;
+    box-shadow: 15px 10px 20px rgba(0,0,0,.25);
+}
+
+/* ----- videos (stacked, only one visible) ----- */
+.md-videos {
+    position: relative; flex: 1.4;
+    aspect-ratio: 16 / 10;
+    border-radius: 25px; overflow: hidden;
+    background: #000;
+}
+.md-video {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%; object-fit: cover;
+    opacity: 0; visibility: hidden;
+    transition: opacity .4s ease, visibility 0s .4s;
+}
+.md-video.active {
+    opacity: 1; visibility: visible;
+    transition: opacity .4s ease .2s;
+}
+
+/* ----- words + button ----- */
+.md-info {
+    position: relative; flex: 1; color: #fff;
+    display: flex; flex-direction: column; justify-content: center;
+}
+
+/* both texts share the same spot, only one shows */
+.md-text { display: none; }
+.md-text.active { display: block; animation: mdRise .5s ease both; }
+
+.md-text h3 { margin: 0 0 14px; font-size: 32px; font-weight: 800; font-family: Nunito}
+.md-text p  {
+    margin: 0 0 28px;
+    font-family: 'Lora', serif; font-weight: 600;
+    font-size: 17px; line-height: 1.7;
+}
+
+@keyframes mdRise {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: none; }
+}
+
+/* ----- button ----- */
+.md-btn {
+    align-self: flex-start;
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 10px 14px 10px 24px;
+    background: #fff; color: #000;
+    border: 0; border-radius: 30px; cursor: pointer;
+    font-size: 18px; font-weight: 800 ;font-family: Nunito;
+   
+    transition: transform .2s;
+}
+.md-btn:hover {
+    opacity: 0.5;
+    transform: scale(1.06);
+}
+
+.md-btn-icon {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px;
+    border: 2px solid #000; border-radius: 50%;
+    font-size: 18px;
+}
+
+/* ----- laptops ----- */
+@media (max-width: 1200px) {
+    .md-box { gap: 35px; padding: 30px; }
+    .md-text h3 { font-size: 28px; }
+    .md-text p  { font-size: 15px; }
+}
+
+/* ----- tablets / phones: video on top ----- */
+@media (max-width: 800px) {
+    .md-title { font-size: 24px; padding: 12px 30px; }
+    .md-box { flex-direction: column; gap: 25px; padding: 20px; }
+    .md-videos { width: 100%; flex: none; }
+    .md-text h3 { font-size: 24px; }
+    .md-text p  { font-size: 14px; }
+}
+
+
+/* tablets / phones: stack video on top */
+@media (max-width: 800px) {
+    .music-title { font-size: 24px; padding: 12px 30px; }
+    .music-box { flex-direction: column; gap: 25px; padding: 20px; }
+    .music-info h3 { font-size: 26px; }
+    .music-info p  { font-size: 14px; }
+}
+
+
+/* ===== TRADITIONAL HANDCRAFT ===== */
+.craft-section {
+    padding: 28px 2px 80px;
+    --h: 200px;        /* picture height */
+    --gap: 30px;       /* space between pictures */
+    --box-h: 340px;    /* green box height */
+}
+
+.craft-title {
+    width: fit-content; margin: 0 auto 40px; padding: 14px 60px;
+    background: #d94f35; color: #fff; border-radius: 40px;
+    font-size: 36px; font-weight: 800; font-family: nunito;
+}
+
+/* stage = 3 picture slots + the green box under the last slot */
+.craft-stage {
+    position: relative;
+    max-width: 900px; margin: 0 auto;
+    height: calc(2 * (var(--h) + var(--gap)) + var(--h) / 2 + var(--box-h));
+}
+
+/* ----- green box (fixed) ----- */
+.craft-box {
+    position: absolute; left: 0; right: 0;
+    top: calc(2 * (var(--h) + var(--gap)) + var(--h) / 2);
+    height: var(--box-h);
+    padding: calc(var(--h) / 2 + 25px) 40px 30px;
+    background: #3f6b3b; border-radius: 30px;
+    color: #fff; text-align: center; z-index: 1;
+    overflow: hidden;
+}
+
+.craft-words { transition: opacity .25s ease, transform .25s ease; }
+.craft-words.fade { opacity: 0; transform: translateY(12px); }
+
+.craft-words h3 { margin: 0 0 12px; font-size: 28px; font-weight: 800; font-family: nunito}
+.craft-words p {
+    margin: 0;
+    font-family: 'Lora', serif; font-weight: 600;
+    font-size: 17px; line-height: 1.7;
+}
+
+/* ----- picture pills ----- */
+.craft-item {
+    position: absolute; left: 0; right: 0;
+    height: var(--h); padding: 0; border: 0;
+    border-radius: 100px; overflow: hidden;
+    background: #222;                      /* was #999, no more gray ends */
+    cursor: pointer; z-index: 2;
+    box-shadow: 8px 12px 18px rgba(0,0,0,.3);
+    top: calc(var(--slot, 0) * (var(--h) + var(--gap)));
+    transition: top .7s cubic-bezier(.6, .05, .25, 1);
+}
+
+.craft-item img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; display: block;
+    transform: scale(1.25);                /* enlarges the picture to hide the empty edges */
+    transition: transform .5s ease;
+}
+
+.craft-item:hover img { transform: scale(1.32); }
+.craft-item::after {                       /* dark layer for reading the word */
+    content: ""; position: absolute; inset: 0;
+    background: rgba(0,0,0,.25);
+}
+
+.craft-label {
+    position: absolute; inset: 0; z-index: 2;
+    display: flex; align-items: center; justify-content: center;
+    padding: 0 30px; text-align: center;
+    color: #fff; font-size: 58px; font-weight: 800; font-family: nunito;
+    text-shadow: 0 2px 8px rgba(0,0,0,.5);
+}
+
+
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background: #efb126;
+    padding: 50px 20px;
+}
+
+.footer-inner {
+    display: flex; align-items: flex-start; justify-content: center;
+    gap: 80px;
+    max-width: 1100px; margin: 0 auto;
+}
+
+.footer-logo img {
+    width: 200px; height: auto; display: block;
+}
+
+.footer-col h4 {
+    margin: 0 0 14px;
+    font-size: 24px; font-weight: 800; color: #000; font-family: nunito;
+}
+
+.footer-col ul {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; flex-direction: column; gap: 12px;
+}
+
+.footer-col a {
+    color: #000; text-decoration: none;
+    font-family: 'Lora', serif; font-size: 16px;
+    transition: color .2s, padding-left .2s;
+}
+.footer-col a:hover { color: #d94f35; padding-left: 6px; }
+
+/* laptops */
+@media (max-width: 1200px) {
+    .footer-inner { gap: 50px; }
+    .footer-logo img { width: 170px; }
+}
+
+/* tablets / phones: logo on top, columns below */
+@media (max-width: 800px) {
+    .site-footer { padding: 35px 20px; }
+    .footer-inner {
+        flex-wrap: wrap; gap: 30px;
+        justify-content: flex-start;
+    }
+    .footer-logo { flex: 0 0 100%; }
+    .footer-logo img { width: 140px; }
+    .footer-col { flex: 1 1 120px; }
+    .footer-col h4 { font-size: 20px; }
+    .footer-col a  { font-size: 14px; }
+}
+/* laptops */
+@media (max-width: 1200px) {
+    .craft-section { --h: 170px; --box-h: 320px; }
+    .craft-label { font-size: 32px; }
+}
+
+/* tablets / phones */
+@media (max-width: 800px) {
+    .craft-section { --h: 110px; --gap: 20px; --box-h: 300px; }
+    .craft-title { font-size: 24px; padding: 12px 30px; }
+    .craft-item { border-radius: 60px; }
+    .craft-label { font-size: 20px; padding: 0 20px; }
+    .craft-box { padding: calc(var(--h) / 2 + 20px) 20px 20px; }
+    .craft-words h3 { font-size: 22px; }
+    .craft-words p  { font-size: 14px; }
+}
+
+
+
+
+/* laptops */
+@media (max-width: 1200px) {
+    .clothing-slider { height: 620px; }
+    .clothing-title { font-size: 32px; padding: 14px 50px; }
+    .clothing-text { top: 160px; }
+    .clothing-text h3 { font-size: 40px; }
+    .clothing-text p  { font-size: 16px; }
+}
+
+/* tablets / phones */
+@media (max-width: 800px) {
+    .clothing-slider { height: 560px; }
+    .clothing-title { font-size: 22px; padding: 10px 30px; }
+    .clothing-text { top: 120px; width: 70%; }
+    .clothing-text h3 { font-size: 26px; }
+    .clothing-text p  { font-size: 11px; }
+    .clothing-person { height: 45%; }
+}
+/* laptops */
+@media (max-width: 1200px) {
+    .clothing-slider { height: 620px; }
+    .clothing-title { font-size: 32px; padding: 14px 50px; }
+    .clothing-text { top: 150px; }
+    .clothing-text h3 { font-size: 34px; }
+    .clothing-text p  { font-size: 14px; }
+}
+
+/* tablets / phones */
+@media (max-width: 800px) {
+    .clothing-slider { height: 560px; }
+    .clothing-title { font-size: 22px; padding: 10px 30px; }
+    .clothing-text { top: 120px; width: 70%; }
+    .clothing-text h3 { font-size: 26px; }
+    .clothing-text p  { font-size: 11px; }
+    .clothing-person { height: 45%; }
+}
+/* Nunito - Headings */
+.culture-intro h2,
+.culture-banner h3 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+}
+
+/* Lora - Paragraphs */
+.culture-description p {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: clamp(12px, 1.2vw, 16px);
+    line-height: 1.6;
+}
+
+/* Responsive Heading */
+.culture-intro h2 {
+    font-size: clamp(24px, 3vw, 38px);
+}
+
+.culture-banner h3 {
+    font-size: clamp(22px, 3.5vw, 42px);
+}
+
+
+
+/* TABLET */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .logo {
+        width: 110px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+}
+
+
+/* PHONE */
+@media (max-width: 767px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 15px 0;
+        gap: 12px;
+    }
+
+/* Desktop */
+.culture-banner h3 {
+    font-size: 32px;
+}
+
+.culture-description p {
+    font-size: 16px;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .culture-banner h3 {
+        font-size: 26px;
+    }
+
+    .culture-description p {
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .culture-banner h3 {
+        font-size: 20px;
+    }
+
+    .culture-description p {
+        font-size: 12px;
+    }
+}
+
+    /* OPEN MENU WHEN CLICKED */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+    }
+
+   
+
+
+    
+    
+}

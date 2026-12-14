@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JOM SABAH - Festival</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&display=swap" rel="stylesheet">
+  <style>
+      
+       /* Lora: top banner words and paragraph */
+   nav a, .navbar a, header a {
+    font-family: 'Lora', serif !important;
+    font-weight: 700 !important;
+    -webkit-text-stroke: 0;
+  }
+      
+    /* Nunito: Festival and Introduction */
+   h1, h2 {
+    font-family: 'Nunito', sans-serif !important;
+    font-weight: 900 !important;
+    -webkit-text-stroke: 0;
+    }
+      
+    body { background: #f5f6f2; }
+
+    h1, h2, h3 { font-family: 'Nunito', sans-serif; font-weight: 900; }
+
+  
+
+   /* Top menu: fade + underline on hover */
+    .navbar .nav-links .nav-link:hover,
+    .navbar .nav-links .nav-link:focus {
+      color: #000000 !important;
+      opacity: 0.5 !important;
+    }
+  
+
+    @media (max-width: 991px) {
+      .navbar .nav-links { flex-direction: column; gap: 10px; }
+    }
+
+    /* ---------- Photo sections with text panel ---------- */
+    .photo-section {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .photo-section > img.bg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .text-panel {
+      position: absolute;
+      top: 0; right: 0;
+      width: 33%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 3vw 3vw 6vw;
+      background: rgba(70, 65, 60, 0.62);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: #ffffff;
+    }
+
+    .text-panel h2 {
+      font-size: clamp(20px, 1.9vw, 38px);
+      margin: 0 0 1vw;
+    }
+
+    .text-panel p {
+      font-family: 'Lora', serif;
+      font-weight: 400;
+      font-size: clamp(14px, 1.15vw, 22px);
+      line-height: 1.55;
+      margin: 0 0 1vw;
+    }
+
+    .down-btn {
+      position: absolute;
+      left: 50%;
+      bottom: 2vw;
+      transform: translateX(-50%);
+      width: clamp(36px, 3vw, 56px);
+      height: clamp(36px, 3vw, 56px);
+      border: 3px solid #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      transition: opacity 0.2s ease;
+    }
+
+    .down-btn:hover { opacity: 0.5; }
+    .down-btn svg { width: 55%; height: 55%; }
+
+    /* ---------- Let's Watch ---------- */
+    .watch-title {
+      font-size: clamp(26px, 2.4vw, 46px);
+      padding: 2.5vw 5vw 1.5vw;
+      margin: 0;
+      color: #000;
+    }
+
+    .video-box {
+      width: 84%;
+      margin: 0 auto;
+      background: #e0452f;
+      border-radius: 2.5vw;
+      padding: 2.2vw;
+      box-shadow: 0.9vw 1.1vw 0 rgba(0, 0, 0, 0.25);
+    }
+
+    .video-box video {
+      display: block;
+      width: 100%;
+      border-radius: 1.6vw;
+      background: #000;
+    }
+
+    /* ---------- Return button ---------- */
+    .return-row {
+      display: flex;
+      justify-content: flex-end;
+      padding: 2.5vw 8vw 3vw;
+    }
+
+    .return-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6vw;
+      background: #efb72c;
+      color: #000;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: clamp(14px, 1.3vw, 24px);
+      padding: 0.7vw 1.8vw;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .return-btn:hover { opacity: 0.5; color: #000; }
+    .return-btn svg { width: 1.3em; height: 1.3em; }
+
+    /* ===== FOOTER ===== */
+.site-footer {
+  background: #efb126;
+  padding: 55px 20px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 85px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  margin-right: 25px;
+}
+
+.footer-logo img {
+  width: 185px;
+  height: auto;
+  display: block;
+}
+
+.footer-col h4 {
+  font-family: 'Nunito', sans-serif !important;
+  font-weight: 900 !important;
+  font-size: 24px;
+  color: #000000;
+  margin: 0 0 16px;
+}
+
+.footer-col a {
+  display: block;
+  margin-bottom: 12px;
+  font-family: 'Lora', serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #000000;
+  text-decoration: none !important;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-col a:last-child {
+  margin-bottom: 0;
+}
+
+.footer-col a:hover {
+  color: #d94f35;
+  padding-left: 6px;
+  text-decoration: none !important;
+}
+
+    /* ---------- Phone screen ---------- */
+    @media (max-width: 768px) {
+      .text-panel {
+        position: static;
+        width: 100%;
+        padding: 25px 20px 80px;
+        background: #5a5550;
+      }
+      .photo-section { overflow: visible; }
+      .text-panel h2 { font-size: 24px; }
+      .text-panel p { font-size: 16px; }
+      .down-btn { bottom: 20px; }
+      .photo-section { position: relative; }
+
+      .watch-title { font-size: 28px; padding: 25px 20px 15px; }
+      .video-box { width: 92%; padding: 14px; border-radius: 20px; box-shadow: 6px 8px 0 rgba(0,0,0,0.25); }
+      .video-box video { border-radius: 12px; }
+      .return-row { padding: 25px 20px; }
+      .return-btn { font-size: 16px; padding: 8px 20px; gap: 8px; }
+
+      .site-footer { flex-direction: column; align-items: center; text-align: center; padding: 30px 20px; gap: 25px; }
+      .footer-logo img { width: 140px; }
+      .footer-col h3 { font-size: 22px; }
+      .footer-col a { font-size: 16px; margin-bottom: 10px; }
+    }
+      
+          /* cover the words that are baked into the picture */
+    .text-panel {
+      width: 41%;
+      background: #4b4642;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
+
+    /* phone: show only the photo part of the picture */
+    @media (max-width: 768px) {
+      .photo-section > img.bg {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        object-position: left center;
+      }
+      .text-panel { width: 100%; }
+    }    .text-panel {
+      width: 41%;
+      background: none;                 /* no grey layer */
+      backdrop-filter: blur(18px);      /* keep the blur */
+      -webkit-backdrop-filter: blur(18px);
+    }
+      
+          .text-panel {
+      width: 41%;
+      background: none;                 /* no grey layer */
+      backdrop-filter: blur(18px);      /* keep the blur */
+      -webkit-backdrop-filter: blur(18px);
+    }
+      
+         @media (max-width: 768px) {
+      .video-box iframe { border-radius: 12px !important; }
+    }
+      
+         /* ===== FOOTER ===== */
+.site-footer {
+    background: #efb126;
+    padding: 50px 20px;
+}
+
+.footer-inner {
+    display: flex; align-items: flex-start; justify-content: center;
+    gap: 80px;
+    max-width: 1100px; margin: 0 auto;
+}
+
+.footer-logo img {
+    width: 200px; height: auto; display: block;
+}
+
+.footer-col h4 {
+    margin: 0 0 14px;
+    font-size: 24px; font-weight: 800; color: #000;
+}
+
+.footer-col ul {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; flex-direction: column; gap: 12px;
+}
+
+.footer-col a {
+    color: #000; text-decoration: none;
+    font-family: 'Lora', serif; font-size: 16px;
+    transition: color .2s, padding-left .2s;
+}
+.footer-col a:hover { color: #d94f35; padding-left: 6px; }
+
+/* laptops */
+@media (max-width: 1200px) {
+    .footer-inner { gap: 50px; }
+    .footer-logo img { width: 170px; }
+}
+
+/* tablets / phones: logo on top, columns below */
+@media (max-width: 800px) {
+    .site-footer { padding: 35px 20px; }
+    .footer-inner {
+        flex-wrap: wrap; gap: 30px;
+        justify-content: flex-start;
+    }
+    .footer-logo { flex: 0 0 100%; }
+    .footer-logo img { width: 140px; }
+    .footer-col { flex: 1 1 120px; }
+    .footer-col h4 { font-size: 20px; }
+    .footer-col a  { font-size: 14px; }
+      }
+      
+        @media (max-width: 768px) {
+
+      /* words + yellow background under the picture */
+      .text-panel {
+        position: static;
+        width: 100%;
+        background: #eeaf24;
+        color: #000000;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        padding: 25px 20px 90px;      /* extra space at the bottom for the arrow */
+      }
+
+      /* arrow button turns black to match */
+      .down-btn {
+        border-color: #000000;
+        color: #000000;
+      }
+
+      /* show only the photo, without the grey panel that is part of the picture */
+      .photo-section > img.bg {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 9 / 10;
+        object-fit: cover;
+        object-position: left center;
+      }
+    }
+    
+    .menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: #111;
+  border-radius: 2px;
+}
+
+@media (max-width: 991px) {
+  .menu-toggle {
+    display: flex;
+  }
+}
+    
+  </style>
+</head>
+<body>
+
+  <!-- Top banner -->
+  <nav class="navbar navbar-expand-lg top-nav" style="background-color: #efb72c; min-height: 95px; padding: 5px 25px;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="about.html">
+        <img src="soo-img/logo.png" alt="Jom Sabah logo">
+      </a>
+     <button class="navbar-toggler menu-toggle border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto nav-links">
+          <li class="nav-item"><a class="nav-link" href="homepage.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="History.html">History</a></li>
+          <li class="nav-item"><a class="nav-link" href="Places.html">Places</a></li>
+          <li class="nav-item"><a class="nav-link" href="Culture.html">Culture</a></li>
+          <li class="nav-item"><a class="nav-link" href="Festival.html">Festivals</a></li>
+          <li class="nav-item"><a class="nav-link" href="food.html">Food</a></li>
+          <li class="nav-item"><a class="nav-link" href="game.html">Game</a></li>
+          <li class="nav-item"><a class="nav-link" href="AboutUs.html">About Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sumazau Dance -->
+  <section class="photo-section" id="TraditionalMusicandGongPerformance">
+    <img class="bg" src="soo-img/subpage3.png" alt="Traditional Music and Gong Performance">
+    <div class="text-panel">
+      <h2>Traditional Music and Gong Performance</h2>
+      <p>Traditional gongs and kulintangan are important musical instruments in Sabah. They are played during festivals, celebrations and cultural performances to create traditional rhythms and bring communities together.</p>
+      <a href="#costume" class="down-btn" aria-label="Next section">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Traditional Costume -->
+  <section class="photo-section" id="costume">
+    <img class="bg" src="soo-img/subpage 3(3).png" alt="Traditional Costume">
+    <div class="text-panel">
+      <h2>Traditional Costume</h2>
+      <p>Traditional gong performers wear traditional Sabah costumes, often decorated with colourful beadwork, silver accessories and cultural patterns. These costumes represent their ethnic identity and cultural heritage.</p>
+      <a href="#watch" class="down-btn" aria-label="Next section">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Let's Watch -->
+  <h2 class="watch-title" id="watch">Let&rsquo;s Watch</h2>
+
+     <div class="video-box">
+    <iframe
+      src="https://www.youtube.com/embed/Fs3xR-ihuMU?si=jjv_iovgJFrZEe2j"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+      style="display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:1.6vw;">
+    </iframe>
+  </div>
+
+  <!-- Return button -->
+  <div class="return-row">
+    <a href="Festival.html" class="return-btn">
+      Return
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+  <div class="footer-inner">
+
+    <a href="about.html" class="footer-logo">
+      <img src="soo-img/logoclear.png" alt="Jom Sabah logo">
+    </a>
+
+    <div class="footer-col">
+      <h4>Info</h4>
+      <a href="homepage.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="culture.html">Culture</a>
+      <a href="food.html">Food</a>
+      <a href="game.html">Game</a>
+      <a href="about.html">About Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Place</h4>
+      <a href="Subpage1.html">Nature &amp; Wildlife</a>
+      <a href="Subpage2.html">Islands &amp; Beaches</a>
+      <a href="Subpage3.html">Cultural Attractions</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Festival</h4>
+      <a href="Festival.html#culture">Culture Festival</a>
+      <a href="Festival.html#customs">Customs &amp; Traditions</a>
+    </div>
+
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

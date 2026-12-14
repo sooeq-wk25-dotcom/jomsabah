@@ -1,0 +1,555 @@
+/* =================================
+   GOOGLE FONTS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+
+/* =================================
+   COLOUR VARIABLES
+================================= */
+
+:root {
+    --red: #D94B32;
+    --yellow: #EFAF24;
+    --green: #477347;
+    --white: #FFFFFF;
+    --background: #F8F7F3;
+    --black: #000000;
+}
+
+
+/* =================================
+   BACKGROUND PATTERN
+================================= */
+
+html {
+    min-height: 100%;
+    background-image: url("./bg.png");
+    background-repeat: repeat;
+    background-size: 300px;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: transparent;
+}
+
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Nunito', sans-serif;
+}
+
+
+/* Header / Navigation Bar */
+header.navbar {
+    background-color: #eeb72b;
+    height: 85px;
+    padding: 0 60px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+header.navbar .logo-container,
+header.navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+header.navbar .logo {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+header.navbar .nav-links {
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+header.navbar .nav-links a {
+    font-family: 'Lora', Georgia, serif;
+    text-decoration: none;
+    color: #111111;
+    font-size: 16px;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+}
+
+header.navbar .nav-links a:hover {
+    opacity: 0.5;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 28px;
+    height: 3px;
+    background: #111;
+    border-radius: 2px;
+}
+
+@media (max-width: 992px) {
+    header.navbar {
+        position: relative;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    header.navbar .logo {
+        height: 48px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    header.navbar .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #eeb72b;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 24px;
+        box-sizing: border-box;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        z-index: 999;
+    }
+
+    header.navbar .nav-links.active {
+        display: flex;
+    }
+}
+
+
+/* =================================
+   GAMES BANNER
+================================= */
+
+.games-banner {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.games-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =================================
+   INTRODUCTION SECTION
+================================= */
+
+.games-intro {
+    width: 92%;
+    max-width: 1250px;
+    margin: 0 auto 20px;
+    padding: 30px 45px 35px;
+    box-sizing: border-box;
+    background: #D94B32;
+    border-radius: 0 0 20px 20px;
+    text-align: center;
+}
+
+.games-intro h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.games-intro p {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   GAMES TITLE
+================================= */
+
+.games-title {
+    padding: 45px 5% 30px;
+    background-color: transparent;
+}
+
+.games-title > h2 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   GAMES ACCORDION (REPLACES GALLERY)
+================================= */
+
+.games-accordion-wrapper {
+    width: 92%;
+    max-width: 950px;
+    margin: 0 auto 60px;
+}
+
+.games-accordion-wrapper .accordion-item {
+    border: 2px solid var(--green);
+    border-radius: 18px !important;
+    margin-bottom: 18px;
+    overflow: hidden;
+    background-color: var(--white);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.games-accordion-wrapper .accordion-header {
+    margin: 0;
+}
+
+.games-accordion-wrapper .accordion-button {
+    font-family: 'Nunito', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--black);
+    background-color: var(--white);
+    padding: 20px 26px;
+    box-shadow: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.games-accordion-wrapper .accordion-button:hover {
+    background-color: #f1f6f1;
+}
+
+.games-accordion-wrapper .accordion-button:not(.collapsed) {
+    background-color: var(--green);
+    color: var(--white);
+}
+
+.games-accordion-wrapper .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+.games-accordion-wrapper .accordion-button:focus {
+    box-shadow: none;
+}
+
+.games-accordion-wrapper .accordion-body {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #222222;
+    padding: 22px 26px;
+    background-color: var(--white);
+}
+
+
+/* =================================
+   THE FOOD BUTTON
+================================= */
+
+.food-button-container {
+    display: flex;
+    justify-content: flex-start;
+    padding: 30px 8% 100px;
+}
+
+.food-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--green);
+    color: var(--white);
+    text-decoration: none;
+    padding: 7px 18px 7px 10px;
+    border-radius: 18px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    transition: 0.3s ease;
+}
+
+.food-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 3px solid var(--white);
+    border-radius: 50%;
+    font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.food-button:hover {
+    opacity: 0.5;
+    transform: translateY(-4px);
+}
+
+.food-button:hover .food-arrow {
+    transform: translateX(-4px);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.site-footer {
+    background: var(--yellow);
+    padding: 50px 20px;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-logo img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+.footer-col h4 {
+    margin: 0 0 14px;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--black);
+}
+
+.footer-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-col a {
+    display: block;
+    color: var(--black);
+    text-decoration: none;
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    font-weight: 400;
+    transition: color 0.2s, padding-left 0.2s;
+}
+
+.footer-col a:hover {
+    color: var(--red);
+    padding-left: 6px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* LAPTOP (1200px and above) */
+@media (min-width: 1200px) {
+    .games-title > h2 {
+        font-size: 50px;
+    }
+}
+
+/* TABLET (601px - 1199px) */
+@media (min-width: 601px) and (max-width: 1199px) {
+    .games-banner {
+        height: 300px;
+    }
+
+    .games-intro {
+        width: 92%;
+        max-width: 1000px;
+        height: auto;
+        padding: 25px 35px 30px;
+    }
+
+    .games-intro h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .games-intro p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .games-title {
+        padding: 40px 5% 25px;
+    }
+
+    .games-title > h2 {
+        font-size: 38px;
+    }
+
+    .games-accordion-wrapper .accordion-button {
+        font-size: 20px;
+        padding: 16px 22px;
+    }
+
+    .games-accordion-wrapper .accordion-body {
+        font-size: 16px;
+    }
+
+    .food-button-container {
+        padding: 25px 6% 80px;
+    }
+
+    .food-button {
+        font-size: 20px;
+    }
+
+    .footer-inner {
+        gap: 40px;
+    }
+
+    .footer-logo img {
+        width: 150px;
+    }
+}
+
+/* IPHONE / MOBILE (600px and below) */
+@media (max-width: 600px) {
+    .games-banner {
+        height: 220px;
+    }
+
+    .games-intro {
+        width: 92%;
+        max-width: none;
+        height: auto;
+        padding: 22px 18px 25px;
+        border-radius: 0 0 15px 15px;
+    }
+
+    .games-intro h2 {
+        font-size: 24px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .games-intro p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .games-title {
+        padding: 30px 5% 20px;
+    }
+
+    .games-title > h2 {
+        font-size: 27px;
+        line-height: 1.3;
+    }
+
+    .games-accordion-wrapper {
+        margin-bottom: 40px;
+    }
+
+    .games-accordion-wrapper .accordion-button {
+        font-size: 17px;
+        padding: 15px 18px;
+    }
+
+    .games-accordion-wrapper .accordion-body {
+        font-size: 14.5px;
+        padding: 16px 18px;
+    }
+
+    .food-button-container {
+        padding: 20px 5% 60px;
+    }
+
+    .food-button {
+        font-size: 17px;
+        gap: 10px;
+        padding: 6px 14px 6px 8px;
+    }
+
+    .food-arrow {
+        width: 34px;
+        height: 34px;
+        font-size: 20px;
+    }
+
+    .site-footer {
+        padding: 35px 20px;
+    }
+
+    .footer-inner {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: flex-start;
+    }
+
+    .footer-logo {
+        flex: 0 0 100%;
+    }
+
+    .footer-logo img {
+        width: 140px;
+    }
+
+    .footer-col {
+        flex: 1 1 120px;
+    }
+
+    .footer-col h4 {
+        font-size: 20px;
+    }
+
+    .footer-col a {
+        font-size: 14px;
+    }
+}

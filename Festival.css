@@ -1,0 +1,28 @@
+    /* Top banner */
+    .top-nav {
+      background: #f0a920;
+      min-height: 6.8vw;
+      padding: 0.5vw 1.8vw;
+      font-family: 'Lora', serif;
+    }
+
+    .top-nav .navbar-brand img { width: 6.2vw; min-width: 70px; }
+
+    .top-nav .nav-link {
+      text-decoration: none;
+    color: #111111;
+    font-size: 16px;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+    }
+
+    .top-nav .nav-link:hover { opacity: 0.5; }
+
+    @media (max-width: 991px) {
+      .top-nav .nav-link { font-size: 16px; }
+    }
+
+    .slider-controls .carousel-indicators button {
+      transition: background-color 0.3s ease;
+    }
+
